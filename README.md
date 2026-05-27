@@ -15,12 +15,7 @@ The system answers questions from uploaded insurance policy documents by retriev
 
 ## Project Domain
 
-**Property & Casualty Insurance**
-
-Selected because:
-- it matches the internship domain
-- policies are structured and retrieval-friendly
-- it is a realistic business use case
+**Vehicle Insurance**
 
 ---
 
